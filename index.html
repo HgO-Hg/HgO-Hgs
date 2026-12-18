@@ -121,15 +121,6 @@
             display: inline-block;
         }
         
-        h1::after {
-            content: "✦";
-            position: absolute;
-            right: -30px;
-            top: 50%;
-            transform: translateY(-50%);
-            animation: sparkle 2s infinite;
-        }
-        
         @keyframes sparkle {
             0%, 100% { opacity: 0.3; }
             50% { opacity: 1; text-shadow: 0 0 15px #fff; }
