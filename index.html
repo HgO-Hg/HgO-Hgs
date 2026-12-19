@@ -406,13 +406,6 @@
             transition: width 0.3s ease;
         }
         
-        .counter {
-            font-size: 1.2rem;
-            font-weight: bold;
-            color: var(--accent-color);
-            text-shadow: 0 0 5px rgba(255, 105, 180, 0.5);
-        }
-        
         /* 加载动画 */
         .loader {
             position: fixed;
@@ -515,7 +508,6 @@
             </div>
             <h1>HgO-Hg Website(∠・ω < )<sup>⌒</sup>★</h1>
             <p><b>计算机、互联网和你</b></p>
-            <p>访问次数: <span class="counter" id="visitCount">0</span></p>
         </header>
 
         <main>
@@ -528,17 +520,18 @@
                 <div class="content-section">
                     <p>欢迎来到互联网的一个角落</p>
                     <p>网页会持续进化，就像</p><abbr title="Hg">Hg</abbr><p>的反应一样充满变数 ✨</p>
-                    
+                    <p>如果你想联系Hg,最好的办法是给我发email:374981268@QQ.com</p>
+                    <p>或者我的bilibili账号:<a href="https://space.bilibili.com/528790447">HgO-Hg</a></p>
                     <div class="links-grid">
                         <div class="link-card">
                             <i class="fas fa-link"></i>
-                            <a href="https://hgo-hg.github.io/HgO-Hgs/URL.html">推荐链接</a>
+                            <a href="https://hgo-hg.com/HgO-Hgs/URL.html">推荐链接</a>
                             <p>互联网计划通</p>
                         </div>
 
                         <div class="link-card">
                             <i class="fas fa-sync-alt"></i>
-                            <a href="https://hgo-hg.github.io/HgO-Hgs/UPDATE.html">网页更新</a>
+                            <a href="https://hgo-hg.com/HgO-Hgs/UPDATE.html">网页更新</a>
                             <p>行走于互联网之际，你我交汇于此</p>
                         </div>
                     </div>
@@ -546,7 +539,7 @@
                     <div class="links-grid">
                         <div class="link-card">
                             <i class="fas fa-blog"></i>
-                            <a href="https://hgo-hg.com">Blog</a>
+                            <a href="https://blog.hgo-hg.com">Blog</a>
                             <p>文学和文字的区别是什么?</p>
                         </div>
                         
@@ -585,18 +578,6 @@
                 document.getElementById('loadTime').textContent = loadTime.toFixed(2);
             }, 800);
         });
-
-        // 访问计数器
-        if (localStorage.getItem('visitCount')) {
-            let count = parseInt(localStorage.getItem('visitCount'));
-            count++;
-            localStorage.setItem('visitCount', count);
-            document.getElementById('visitCount').textContent = count;
-        } else {
-            localStorage.setItem('visitCount', 1);
-            document.getElementById('visitCount').textContent = 1;
-        }
-
         // 时间显示函数
         function getTime() {
             const padZero = num => num.toString().padStart(2, '0');
@@ -727,12 +708,3 @@
     </script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
